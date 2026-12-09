@@ -1,0 +1,9 @@
+[package]
+name = "strict-roman-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["zf16cae"]
+description = "Strict Roman numeral converter with subtractive validation"
+license = "MIT"
+
+[dependencies]
